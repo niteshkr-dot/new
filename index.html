@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Special Persion ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+  <div id="stars"></div>
+  <div id="hearts"></div>
+
+  <section class="intro" id="intro">
+    <div class="big-heart">💗</div>
+    <p class="small">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+    <h1>My Special Persion</h1>
+    <p class="subtitle">Some beautiful things are worth waiting for...</p>
+    <button id="openBtn">Open Your Surprise 🎁</button>
+  </section>
+
+  <main id="surprise" class="hidden">
+    <section class="hero">
+      <div class="big-heart">💖</div>
+      <p class="small">A MESSAGE FROM THE HEART</p>
+      <h2>For My Special Persion</h2>
+      <p class="subtitle">A beautiful wish for a beautiful future.</p>
+    </section>
+
+    <section class="letter">
+      <h2>💌 A Little Letter</h2>
+      <p>My Dear,</p>
+      <p>
+        I don't know what tomorrow holds, but I hope it brings
+        beautiful moments, happiness and countless reasons to smile.
+      </p>
+      <p>
+        Until our paths meet, keep smiling and chasing your dreams.
+        May your life always be filled with love, peace and joy.
+      </p>
+      <p class="signature">With warm wishes ❤️</p>
+    </section>
+
+    <section class="gift-section">
+      <h2>🎁 A Little Surprise</h2>
+      <div class="gift" id="gift" role="button" tabindex="0"
+           aria-label="Open surprise gift">
+        <div class="gift-lid"></div>
+        <div class="gift-box">🎁</div>
+      </div>
+      <p id="giftText">Tap the gift to open it!</p>
+    </section>
+
+    <section class="gallery">
+      <h2>📸 Beautiful Memories</h2>
+      <p class="subtitle">A little collection of beautiful moments.</p>
+      <div class="photos">
+        <img src="assets/photo1.jpeg" alt="Memory one">
+        <img src="assets/photo2.jpeg" alt="Memory two">
+        <img src="assets/photo3.jpeg" alt="Memory three">
+        <img src="assets/photo4.jpeg" alt="Memory four">
+      </div>
+    </section>
+
+    <section class="music-section">
+      <h2>🎵 A Little Music</h2>
+      <button id="musicBtn">▶ Play Music</button>
+      <audio id="audio" src="assets/music.mpeg" loop></audio>
+    </section>
+
+    <footer>Made with warm wishes ❤️</footer>
+  </main>
+
+  <div id="surpriseModal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-emoji">💝</div>
+      <h2>A Beautiful Wish!</h2>
+      <p>
+        May your days be filled with happiness,
+        your dreams come true, and your future shine bright. ✨
+      </p>
+      <button id="closeModal">Close ❤️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

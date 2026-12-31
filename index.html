@@ -3,84 +3,174 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Special Persion ❤️</title>
+  <meta name="theme-color" content="#170b2b">
+  <title>My Special Person ❤️ | Happy New Year 2027</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 </head>
 <body>
 
+  <canvas id="fireworks"></canvas>
   <div id="stars"></div>
   <div id="hearts"></div>
+  <div id="confetti"></div>
 
-  <section class="intro" id="intro">
-    <div class="big-heart">💗</div>
-    <p class="small">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
-    <h1>My Special Persion</h1>
-    <p class="subtitle">Some beautiful things are worth waiting for...</p>
-    <button id="openBtn">Open Your Surprise 🎁</button>
+  <!-- INTRO PAGE -->
+  <section id="intro" class="intro">
+    <div class="intro-card">
+      <div class="intro-crown">✨</div>
+      <p class="small-heading">A LITTLE NEW YEAR SURPRISE</p>
+      <h1>My Future<br><span>Wife ❤️</span></h1>
+      <p class="intro-text">
+        Some beautiful things are worth waiting for...
+      </p>
+      <div class="year-badge">HAPPY NEW YEAR 2027 🎆</div>
+      <button id="startBtn" class="main-btn">
+        Open Your Surprise 🎁
+      </button>
+      <p class="intro-bottom">A special wish from someone who believes in beautiful beginnings.</p>
+    </div>
   </section>
 
-  <main id="surprise" class="hidden">
+  <!-- MAIN PAGE -->
+  <main id="mainPage" class="hidden">
+
+    <nav class="navbar">
+      <div class="brand">🌹 My Special Person</div>
+      <div class="nav-actions">
+        <button id="themeBtn" class="nav-btn">🌙 Theme</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
     <section class="hero">
-      <div class="big-heart">💖</div>
-      <p class="small">A MESSAGE FROM THE HEART</p>
-      <h2>For My Special Persion</h2>
-      <p class="subtitle">A beautiful wish for a beautiful future.</p>
-    </section>
-
-    <section class="letter">
-      <h2>💌 A Little Letter</h2>
-      <p>My Dear,</p>
-      <p>
-        I don't know what tomorrow holds, but I hope it brings
-        beautiful moments, happiness and countless reasons to smile.
+      <div class="hero-glow"></div>
+      <p class="eyebrow">A NEW CHAPTER • A NEW BEGINNING</p>
+      <h1>Happy New Year<br><span>2027 ❤️</span></h1>
+      <p class="hero-message">
+        May this new year bring you endless happiness,
+        beautiful memories and countless reasons to smile.
       </p>
-      <p>
-        Until our paths meet, keep smiling and chasing your dreams.
-        May your life always be filled with love, peace and joy.
-      </p>
-      <p class="signature">With warm wishes ❤️</p>
-    </section>
 
-    <section class="gift-section">
-      <h2>🎁 A Little Surprise</h2>
-      <div class="gift" id="gift" role="button" tabindex="0"
-           aria-label="Open surprise gift">
-        <div class="gift-lid"></div>
-        <div class="gift-box">🎁</div>
-      </div>
-      <p id="giftText">Tap the gift to open it!</p>
-    </section>
-
-    <section class="gallery">
-      <h2>📸 Beautiful Memories</h2>
-      <p class="subtitle">A little collection of beautiful moments.</p>
-      <div class="photos">
-        <img src="photo1.jpeg" alt="Memory one">
-        <img src="photo2.jpeg" alt="Memory two">
-        <img src="photo3.jpeg" alt="Memory three">
-        <img src="photo4.jpeg" alt="Memory four">
+      <div class="countdown-box">
+        <p id="countdownTitle">The New Year celebration begins in</p>
+        <div class="countdown">
+          <div><strong id="days">00</strong><small>Days</small></div>
+          <div><strong id="hours">00</strong><small>Hours</small></div>
+          <div><strong id="minutes">00</strong><small>Minutes</small></div>
+          <div><strong id="seconds">00</strong><small>Seconds</small></div>
+        </div>
+        <p id="countdownMessage"></p>
       </div>
     </section>
 
-    <section class="music-section">
-      <h2>🎵 A Little Music</h2>
-      <button id="musicBtn">▶ Play Music</button>
-      <audio id="audio" src="music.mpeg" loop></audio>
+    <!-- LETTER -->
+    <section class="section letter-section">
+      <p class="eyebrow">A MESSAGE FROM THE HEART</p>
+      <h2>A Little Letter For You 💌</h2>
+
+      <div class="letter-card">
+        <div class="letter-icon">💗</div>
+        <h3>My Dear,</h3>
+        <p>
+          Happy New Year 2027! 🎉
+        </p>
+        <p>
+          A new year brings new hopes, new dreams and beautiful
+          possibilities. Even though our meeting may still be ahead,
+          I hope this year brings you happiness, success, peace
+          and wonderful memories.
+        </p>
+        <p>
+          May every month bring you something to be grateful for,
+          every day give you a reason to smile, and every dream
+          take you one step closer to your goals.
+        </p>
+        <p>
+          Wherever life takes us, I hope our future is filled
+          with kindness, understanding, respect and happiness.
+        </p>
+        <h3 class="signature">With warm wishes,<br>Your Future Someone ❤️</h3>
+      </div>
     </section>
 
-    <footer>Made with warm wishes ❤️</footer>
+    <!-- 12 MONTH WISHES -->
+    <section class="section">
+      <p class="eyebrow">12 MONTHS • 12 BEAUTIFUL WISHES</p>
+      <h2>My Wishes For Your 2027 ✨</h2>
+
+      <div class="wishes-grid">
+        <div class="wish">🌸 <b>January</b><span>Fresh beginnings</span></div>
+        <div class="wish">💖 <b>February</b><span>Lots of happiness</span></div>
+        <div class="wish">🌷 <b>March</b><span>Beautiful memories</span></div>
+        <div class="wish">☀️ <b>April</b><span>New opportunities</span></div>
+        <div class="wish">🦋 <b>May</b><span>Peace and growth</span></div>
+        <div class="wish">🌈 <b>June</b><span>Reasons to smile</span></div>
+        <div class="wish">⭐ <b>July</b><span>Dreams come true</span></div>
+        <div class="wish">🌻 <b>August</b><span>Strength and courage</span></div>
+        <div class="wish">🍀 <b>September</b><span>Good fortune</span></div>
+        <div class="wish">🎀 <b>October</b><span>Sweet surprises</span></div>
+        <div class="wish">🕊️ <b>November</b><span>Peaceful days</span></div>
+        <div class="wish">🎆 <b>December</b><span>A wonderful ending</span></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section">
+      <p class="eyebrow">BEAUTIFUL MOMENTS</p>
+      <h2>A Gallery Full Of Dreams 📸</h2>
+      <p class="section-subtitle">A little collection of beauty, hope and happiness.</p>
+
+      <div class="gallery">
+        <img src="photo1.jpeg" alt="Beautiful flowers" onerror="this.src='https://placehold.co/600x600/35134d/ffffff?text=Your+Photo+1'">
+        <img src="photo2.jpeg" alt="Beautiful lights" onerror="this.src='https://placehold.co/600x600/35134d/ffffff?text=Your+Photo+2'">
+        <img src="photo3.jpeg" alt="Flowers and roses" onerror="this.src='https://placehold.co/600x600/35134d/ffffff?text=Your+Photo+3'">
+        <img src="photo4.jpeg" alt="New Year celebration" onerror="this.src='https://placehold.co/600x600/35134d/ffffff?text=Your+Photo+4'">
+      </div>
+    </section>
+
+    <!-- MUSIC -->
+    <section class="section music-section">
+      <p class="eyebrow">A LITTLE MUSIC FOR THE MOMENT</p>
+      <h2>Play Our Celebration Music 🎵</h2>
+      <div class="music-card">
+        <div class="music-disc">🎶</div>
+        <h3>Our New Year Melody</h3>
+        <p>Let the celebration begin!</p>
+        <audio id="music" src="music.mpeg" preload="metadata"></audio>
+        <button id="musicBtn" class="main-btn">▶ Play Music</button>
+        <p id="musicStatus" class="music-status">Music is paused</p>
+      </div>
+    </section>
+
+    <!-- GIFT -->
+    <section class="section gift-section">
+      <p class="eyebrow">ONE LAST SURPRISE</p>
+      <h2>There Is A Gift For You 🎁</h2>
+      <button id="giftBtn" class="gift-box" aria-label="Open surprise gift">🎁</button>
+      <p>Tap the gift to open your New Year surprise.</p>
+    </section>
+
+    <footer>
+      <div class="footer-heart">❤️</div>
+      <h2>Happy New Year 2027!</h2>
+      <p>May your year shine as brightly as the stars.</p>
+      <p class="copyright">Made with good wishes ✨</p>
+    </footer>
+
   </main>
 
-  <div id="surpriseModal" class="modal hidden">
+  <!-- GIFT MODAL -->
+  <div id="giftModal" class="modal hidden">
     <div class="modal-card">
-      <div class="modal-emoji">💝</div>
-      <h2>A Beautiful Wish!</h2>
+      <button id="closeModal" class="close-btn" aria-label="Close">×</button>
+      <div class="modal-gift">💝</div>
+      <h2>A Wish For You!</h2>
       <p>
-        May your days be filled with happiness,
-        your dreams come true, and your future shine bright. ✨
+        May 2027 be filled with beautiful opportunities,
+        good health, success, laughter and unforgettable moments.
       </p>
-      <button id="closeModal">Close ❤️</button>
+      <h3>Keep Shining! ✨</h3>
+      <button id="modalOk" class="main-btn">Thank You ❤️</button>
     </div>
   </div>
 
